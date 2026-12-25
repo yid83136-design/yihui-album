@@ -1,5 +1,7 @@
 # 幻紫星河 · 依慧专属云端相册
 
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
+
 纯前端单文件云相册：**ImgBB 图床 + JSONBin 云存储**，无需服务器，双击即可运行。
 
 ## 文件说明
